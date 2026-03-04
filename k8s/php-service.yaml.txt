@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: coretechfusions-app-service
+  labels:
+    app: coretechfusions
+spec:
+  type: ClusterIP
+  selector:
+    app: coretechfusions
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80

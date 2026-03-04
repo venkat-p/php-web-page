@@ -1,0 +1,21 @@
+<section>
+<h2>Company Overview</h2>
+<p>
+Coretechfusions is a technology-driven startup delivering innovative software,
+cloud, AI, IoT, and smart infrastructure solutions across healthcare,
+banking, e-commerce, and enterprise environments.
+</p>
+</section>
+
+<section>
+<h2>Core Services</h2>
+<ul>
+<li>Healthcare & Enterprise Software Development</li>
+<li>AWS Cloud Infrastructure & DevOps</li>
+<li>Banking & Financial Microservices</li>
+<li>Website Hosting & E-commerce Solutions</li>
+<li>AI & GenAI Intelligent Platforms</li>
+<li>IoT & Smart Devices</li>
+<li>CCTV & Smart Surveillance</li>
+</ul>
+</section>

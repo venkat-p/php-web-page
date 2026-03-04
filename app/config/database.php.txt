@@ -1,0 +1,22 @@
+<?php
+class Database {
+    private $host = "mysql";
+    private $db_name = "coretechfusions";
+    private $username = "root";
+    private $password = "root";
+
+    public function connect() {
+        $conn = null;
+        try {
+            $conn = new PDO(
+                "mysql:host=" . $this->host . ";dbname=" . $this->db_name,
+                $this->username,
+                $this->password
+            );
+            $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+        } catch(PDOException $e) {
+            echo "Database Error: " . $e->getMessage();
+        }
+        return $conn;
+    }
+}

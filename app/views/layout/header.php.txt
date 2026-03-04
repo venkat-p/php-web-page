@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coretechfusions India Private Limited</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header>
+    <h1>Coretechfusions India Private Limited</h1>
+    <p>Cloud | AI | IoT | Smart Infrastructure Solutions</p>
+</header>
